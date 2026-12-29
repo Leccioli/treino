@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ciclo de treino</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#E9EDEA" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#141A17" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Treino">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="app"></main>
+<div id="timer" hidden role="timer"><span id="t-nome"></span><b id="t-num">0:00</b><button id="t-mais">+30 s</button><button id="t-fim">Parar</button></div>
+<nav id="abas" aria-label="Seções">
+<a href="#treino">Treino</a><a href="#evolucao">Evolução</a><a href="#corrida">Corrida</a><a href="#ciclos">Ciclos</a><a href="#backup">Backup</a>
+</nav>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
